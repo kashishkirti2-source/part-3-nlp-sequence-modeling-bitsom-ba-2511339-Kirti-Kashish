@@ -1,0 +1,11 @@
+Text,Actual,Predicted
+I am checking if there is any scheduled maintenance today.,1,1
+The app experience is smooth and reliable. I appreciate the quick response.,2,2
+Can you confirm whether my ticket has been assigned?,1,1
+I have raised multiple tickets but nobody has fixed the problem. My ticket number is 88027.,0,0
+Billing is incorrect and I was charged twice this month.,0,0
+I want to cancel because the service quality is poor and unreliable.,0,0
+The internet speed is slow and customer care is not helping.,0,0
+Can you share the status of my router request?,1,1
+The product quality is bad and I regret purchasing it.,0,0
+I have raised multiple tickets but nobody has fixed the problem. My ticket number is 57951.,0,0
